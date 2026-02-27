@@ -1,0 +1,17 @@
+retrieval_metrics:
+  - recall_at_k
+  - precision_at_k
+  - mrr
+  - ndcg
+  k_values: [1, 3, 5, 10]
+
+generation_metrics:
+  - faithfulness
+  - context_relevance
+  - answer_similarity
+  - hallucination_rate
+
+logging:
+  format: json
+  save_predictions: true
+  save_timing: true

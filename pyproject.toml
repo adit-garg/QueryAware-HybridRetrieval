@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragbench"
+version = "0.1.0"
+description = "Research-grade hybrid retrieval benchmark framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+  "rank-bm25>=0.2.2",
+  "sentence-transformers>=2.7",
+  "scikit-learn>=1.5",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40"]
+rerank = ["transformers>=4.44", "torch>=2.2"]
+faiss = ["faiss-cpu>=1.8"]
+beir = ["beir", "datasets>=2.20"]
+api = ["fastapi>=0.112", "uvicorn>=0.30"]
+visualization = ["streamlit>=1.36", "matplotlib>=3.9", "seaborn>=0.13"]
+ragas = ["ragas>=0.1.18"]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+  "ingestion*",
+  "indexing*",
+  "retrieval*",
+  "reranker*",
+  "generation*",
+  "evaluation*",
+  "experiments*",
+]

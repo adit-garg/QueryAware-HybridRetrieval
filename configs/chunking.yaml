@@ -1,0 +1,20 @@
+chunking_profiles:
+  fixed:
+    strategy: fixed
+    chunk_size: 80
+    overlap: 0
+
+  sliding:
+    strategy: sliding
+    chunk_size: 80
+    overlap: 20
+
+  semantic:
+    strategy: semantic
+    semantic_threshold: 0.35
+    min_sentences: 2
+
+  late:
+    strategy: late
+    window_sentences: 3
+    top_spans: 3

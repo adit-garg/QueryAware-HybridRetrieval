@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ragas/
+*.egg-info/
+build/
+dist/
+runs/
+.ipynb_checkpoints/
+.DS_Store
+data/beir/
