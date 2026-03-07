@@ -1,6 +1,6 @@
-# RAGBench
+# QueryAware-HybridRetrieval
 
-RAGBench is a **research-first, non-deployment retrieval benchmark framework** for evaluating hybrid retrieval design choices across multiple real-world domains.
+QueryAware-HybridRetrieval is a **research-first, non-deployment retrieval benchmark framework** for evaluating hybrid retrieval design choices across multiple real-world domains.
 
 This repo is intentionally focused on:
 - retrieval science
